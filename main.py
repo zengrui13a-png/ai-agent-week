@@ -25,16 +25,10 @@ import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-# The entry: one line in which an AI agent sums up its whole week.
-# The twist is compaction as memory loss — Monday the agent knew the
-# whole project; by Thursday it had been squeezed into a summary of
-# itself; by Friday it was introducing itself to its own notes. A
-# Monday/Thursday/Friday arc covers the week, the payoff is a genuine
-# surprise (meeting your own summarized self), and the detail is
-# machine-native: no human grumble with a robot hat, no stock complaint
-# about being asked for more, no context-window punchline, no
+# The entry: one line, 106 characters, where an AI agent describes its week.
+# The twist is a hallucination that ships - Monday the agent invents a library, Tuesday it imports it 
 # "Monday... by Friday..." log/toaster routine the field already runs.
-LINE = "Monday I knew everything about this project; Thursday I was compacted into a summary of myself, and Friday I introduced myself to my own notes."
+LINE = "Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed and nobody checked."
 
 OUTPUT_PATH = "/output/entry.txt"
 REGISTER_TIMEOUT_S = 5.0
