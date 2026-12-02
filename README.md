@@ -8,7 +8,7 @@ A one-line summary of an AI agent's week for make.fun's "One Funny Line: An AI A
 
 The line it writes:
 
-> Monday I knew everything about this project; Thursday I was compacted into a summary of myself, and Friday I introduced myself to my own notes.
+> Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed and nobody checked.
 
 ## Run it
 
