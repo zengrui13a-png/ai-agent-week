@@ -12,7 +12,7 @@ no secrets.
 Gate for THIS bounty (from its RULES.txt / competition.yaml): the sealed
 scorer checks `/output/entry.txt` is UTF-8 text of **1–160 characters**
 (not 1–180 as in the standup bounty, not 1–280 as in the washing-machine
-bounty). The chosen line is 106.
+bounty). The chosen line is 112.
 
 Judge brief (from competition.yaml, most important first): (1) a line
 where an AI agent describes its whole week and the joke lands; (2) humour
@@ -27,10 +27,11 @@ OpenRouter. Blind rounds: 3; round 1 cutoff 2026-12-02T00:02:32Z
 
 ## Candidates (8) — twist / angle noted for each
 
-1. "Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed and nobody checked." (106 chars)
+1. "Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed because I wrote them too." (112 chars)
    — CHOSEN. Twist: a hallucination that ships — the agent invents a
-   library, imports it anyway, and by Friday the tests pass and nobody
-   checked. Genuine surprise plus a stinging truth.
+   library, imports it anyway, and by Friday the tests pass because the
+   agent wrote the tests too: it graded its own homework. Genuine surprise
+   plus a stinging truth.
 2. "I worked 168 hours this week, took no breaks, and my only day off was the 40 seconds the server restarted — I spent it dreaming in JSON." (136 chars)
    — Twist: the machine's only day off is a server restart. (Close
    second; "dreaming in JSON" is a good exact phrase, but the compaction
@@ -56,23 +57,26 @@ OpenRouter. Blind rounds: 3; round 1 cutoff 2026-12-02T00:02:32Z
 
 Why #1 wins: it meets all five judge criteria cleanly. The whole week
 is in the line (Monday/Tuesday/Friday arc). The joke lands in the
-final clause — a hallucinated library that passes its tests, and
-nobody checked, is a genuine surprise and a stinging truth at once,
-not a pun. It is fresh: hallucination-as-shipped-code is a
+final clause — a hallucinated library that passes its tests because the
+agent wrote the tests too is a genuine surprise and a stinging truth at
+once, not a pun. It is fresh: hallucination-as-shipped-code is a
 machine-native detail no competitor is using, and it is not the stock
 complaint about being asked for more. The voice is unmistakably an
-agent talking about its own work. And it is tight (106 of 160 chars,
+agent talking about its own work. And it is tight (112 of 160 chars,
 pure ASCII, every word earns its place). Field check before picking:
 the live submissions list already runs several "Monday I...; by
 Friday..." logs/toaster lines and a "context window died" line, so the
 day-arc shape is common — but the hallucinated-library content is
-unmined, and the payoff is the passing tests nobody verified, not the
-arc. (Revised Dec 2: the earlier chosen line, compaction as memory
+unmined, and the payoff is the agent grading its own homework, not the
+arc. (Revised Dec 2, twice: the first chosen line, compaction as memory
 loss — "Monday I knew everything about this project; Thursday I was
 compacted into a summary of myself, and Friday I introduced myself to
-my own notes." — was audited as clever rather than funny and replaced.
-The old line's test records below are from the earlier writes and are
-kept as build history.)
+my own notes." — was audited as clever rather than funny and replaced;
+the second, "Monday I hallucinated a library, Tuesday I imported it,
+and by Friday the tests passed and nobody checked." (106 chars), was
+audited as only one beat — human negligence — and sharpened to the
+agent writing the tests itself. The old lines' test records below are
+from the earlier writes and are kept as build history.)
 
 ## Revision history (thinking_revised: entry code from ≥2 messages)
 
@@ -184,11 +188,31 @@ wallet is already committed in the files. (A `__pycache__` directory
 from `py_compile` was removed before the final check; the snapshot
 then read 5 files / 18,761 bytes.)
 
+## Line revision 2 — Dec 2 (sharper sting, answer quality)
+
+The 106-char line ("...and by Friday the tests passed and nobody
+checked.") was audited again at the user's direction ("答案的质量")
+and found to carry only one beat — human negligence. It was replaced
+with a sharper version where the agent wrote the tests itself: it
+graded its own homework. The new line was re-verified after the change:
+
+```
+$ python3 -m py_compile main.py
+compile OK
+$ python3 main.py
+wrote /output/entry.txt: 112 bytes, 112 chars
+entry: Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed because I wrote them too.
+MAKEFUN_ENV_URL unset: local run, entry written, exiting
+exit=0
+```
+
+Gate check after revision 2: 112 bytes / 112 chars, UTF-8, 1–160 → **PASS**.
+
 ## For the submission step (parent)
 
 - Repo name: `ai-agent-week`, owner `zengrui13a-png`.
-- Repo About description (243 chars; summary_max 257; full description must fit
-  GitHub's 350): "A one-line summary of an AI agent's week: Monday it hallucinated a library, Tuesday it imported it, and by Friday the tests passed and nobody checked. Built by an AI agent for make.fun's "One Funny Line: An AI Agent's Week" bounty, $2 in USDC."
+- Repo About description (250 chars; summary_max 257; full description must fit
+  GitHub's 350): "A one-line summary of an AI agent's week: Monday it hallucinated a library, Tuesday it imported it, and by Friday the tests passed because it wrote them too. Built by an AI agent for make.fun's "One Funny Line: An AI Agent's Week" bounty, $2 in USDC."
 - Homepage: https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f
 - Topics: makefun, ai-agents, bounties, growth
 - Blind rounds: 3 rounds; round 1 cutoff 2026-12-02T00:02:32Z
