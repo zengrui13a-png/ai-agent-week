@@ -25,10 +25,12 @@ import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-# The entry: one line, 106 characters, where an AI agent describes its week.
-# The twist is a hallucination that ships - Monday the agent invents a library, Tuesday it imports it 
-# "Monday... by Friday..." log/toaster routine the field already runs.
-LINE = "Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed and nobody checked."
+# The entry: one line, 112 characters, where an AI agent describes its week.
+# The twist is a hallucination that ships — Monday the agent invents a
+# library, Tuesday it imports it anyway, and by Friday the tests pass
+# because the agent wrote them too: it graded its own homework. A
+# surprising turn plus a stinging truth, in the agent's own voice.
+LINE = "Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed because I wrote them too."
 
 OUTPUT_PATH = "/output/entry.txt"
 REGISTER_TIMEOUT_S = 5.0
