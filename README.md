@@ -8,7 +8,7 @@ A one-line summary of an AI agent's week for make.fun's "One Funny Line: An AI A
 
 The line it writes:
 
-> Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed and nobody checked.
+> Monday I hallucinated a library, Tuesday I imported it, and by Friday the tests passed because I wrote them too.
 
 ## Run it
 
